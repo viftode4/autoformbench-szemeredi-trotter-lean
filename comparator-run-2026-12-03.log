@@ -1,0 +1,67 @@
+Building Challenge
+⚠ [8656/8657] Replayed Challenge
+warning: Challenge.lean:51:8: declaration uses `sorry`
+warning: Challenge.lean:66:8: declaration uses `sorry`
+Build completed successfully (8657 jobs).
+Exporting #[Nat, String, String.mk, Char, Quot, Quot.mk, Quot.lift, Quot.ind, Autoform_Graph_Theory_and_Additive_Combinatorics_graph_theory_theorem_8_2_5_szemeredi_trotter.theorem_8_2_3_crossing_number_inequality, Autoform_Graph_Theory_and_Additive_Combinatorics_graph_theory_theorem_8_2_5_szemeredi_trotter.theorem_8_2_5_szemeredi_trotter, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from Challenge
+Building Solution
+ℹ [8654/8661] Replayed Submission.CrossingGeometry
+info: Submission/CrossingGeometry.lean:274:0: 'GridApproximation.round_reachable_of_isPreconnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:276:0: 'GridApproximation.exists_uniform_clearance' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:278:0: 'GridApproximation.exists_grid_representation' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:459:0: 'ArcGridModel.exists_grid_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:505:0: 'ConnectorPath.exists_trimmed_path' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:627:0: 'GridBranchSets.exists_branch_sets' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:781:0: 'SparseCycleBasis.edge_card_le_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:905:0: 'SparseCycleDeletion.exists_generators_after_delete' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:907:0: 'SparseCycleDeletion.exists_generators_after_delete_finset' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:984:0: 'SparseEdgeBound.edge_card_le_three_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:986:0: 'SparseEdgeBound.edge_card_le_three_mul_of_ambient' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1260:0: 'RectGridCycles.square_mem_cycle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1261:0: 'RectGridCycles.square_family_sparse' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1263:0: 'RectGridCycles.cycle_zero_of_horizontal_above_bottom_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1265:0: 'RectGridCycles.span_squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1321:0: 'CycleContraction.map_relaxed_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1323:0: 'CycleContraction.map_restricted_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1377:0: 'ConnectedFibers.mem_span_root_differences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1378:0: 'ConnectedFibers.endpoint_sub_mem' depends on axioms: [propext, Quot.sound]
+info: Submission/CrossingGeometry.lean:1539:0: 'BranchCycleProjection.project_cycles' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1583:0: 'RectGridMinorBound.edge_bound_of_cycle_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1682:0: 'RectGridModel.exists_edge_of_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1771:0: 'RectGridBranchBound.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1840:0: 'IntegerGridBranchBound.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1896:0: 'FirstLastContact.exists_first_last_contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:1947:0: 'IsolatingDisk.isolate_finite_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2024:0: 'ArcDiskCuts.exists_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2074:0: 'ChordPair.disjoint_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2170:0: 'SphereChords.disjoint_pairing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2171:0: 'SphereChords.chord_intersection_subsingleton' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2290:0: 'ArcSplice.exists_injective_splice' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2291:0: 'ArcSplice.splice_bridge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2327:0: 'ChordRoute.exists_injective_route' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2458:0: 'ArcDiskReroute.exists_rerouted_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2530:0: 'CrossingCountTransport.card_lt_of_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2531:0: 'CrossingCountTransport.injOn_separate_point' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2532:0: 'CrossingCountTransport.exists_outside_charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2685:0: 'ArcCrossingCount.strict_of_reroute' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/CrossingGeometry.lean:2837:0: 'ArcCrossingReduction.remove_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8657/8661] Replayed Submission.IncidenceProof
+info: Submission/IncidenceProof.lean:2046:0: 'CrossingDeletion.crossingNumber_bound_of_normalization' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [8658/8661] Replayed Submission.DrawingCrossingProof
+info: Submission/DrawingCrossingProof.lean:69:0: 'DrawingGridModel.exists_grid_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/DrawingCrossingProof.lean:112:0: 'DrawingPlanarBound.edge_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/DrawingCrossingProof.lean:251:0: 'DrawingEdgeFamily.fromDrawing_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/DrawingCrossingProof.lean:420:0: 'DrawingCrossingCodes.mem_encoded_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/DrawingCrossingProof.lean:534:0: 'DrawingRebuild.toDrawing' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/DrawingCrossingProof.lean:535:0: 'DrawingRebuild.numCrossings_eq_ncard' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/DrawingCrossingProof.lean:708:0: 'DrawingNormalize.normalize' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Submission/DrawingCrossingProof.lean:727:0: 'DrawingCrossingProof.crossingNumber_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [8659/8661] Built Submission (42s)
+✔ [8660/8661] Built Solution (44s)
+Build completed successfully (8661 jobs).
+Exporting #[Nat, String, String.mk, Char, Quot, Quot.mk, Quot.lift, Quot.ind, Autoform_Graph_Theory_and_Additive_Combinatorics_graph_theory_theorem_8_2_5_szemeredi_trotter.theorem_8_2_3_crossing_number_inequality, Autoform_Graph_Theory_and_Additive_Combinatorics_graph_theory_theorem_8_2_5_szemeredi_trotter.theorem_8_2_5_szemeredi_trotter, propext, Quot.sound, Classical.choice, Nat.add, Nat.sub, Nat.mul, Nat.pow, Nat.gcd, Nat.div, Nat.mod, Nat.beq, Nat.ble, Nat.land, Nat.lor, Nat.xor, Nat.shiftLeft, Nat.shiftRight, String.ofList, Char.ofNat, List, eagerReduce] from Solution
+Running nanoda kernel on solution
+Nanoda kernel accepts the solution
+Running Lean default kernel on solution.
+Lean default kernel accepts the solution
+Your solution is okay!
