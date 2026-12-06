@@ -16,6 +16,6 @@ jobs:
         run: lake build Solution
       - name: Axioms of the graded declarations
         run: |
-          printf 'import Solution\n#print axioms theorem_8_2_3_crossing_number_inequality\n#print axioms theorem_8_2_5_szemeredi_trotter\n' > /tmp/Ax.lean
+          printf 'import Solution\n#print axioms Autoform_Graph_Theory_and_Additive_Combinatorics_graph_theory_theorem_8_2_5_szemeredi_trotter.theorem_8_2_3_crossing_number_inequality\n#print axioms Autoform_Graph_Theory_and_Additive_Combinatorics_graph_theory_theorem_8_2_5_szemeredi_trotter.theorem_8_2_5_szemeredi_trotter\n' > /tmp/Ax.lean
           lake env lean /tmp/Ax.lean | tee axioms.txt
           ! grep -q sorryAx axioms.txt
