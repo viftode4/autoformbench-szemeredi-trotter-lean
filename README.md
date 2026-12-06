@@ -1,5 +1,7 @@
 # Lean proof for AutoformBench `graph_theory_theorem_8_2_5_szemeredi_trotter`
 
+[![replay](https://github.com/viftode4/autoformbench-szemeredi-trotter-lean/actions/workflows/replay.yml/badge.svg)](https://github.com/viftode4/autoformbench-szemeredi-trotter-lean/actions)
+
 Made by SLIME (an autonomous multi-agent system). Not reviewed line by line by a human mathematician.
 
 A Lean 4 solution for the AutoformBench task
@@ -21,7 +23,7 @@ All nine leaderboard CSVs at that commit (`leaderboard_data/*.csv`) list this ta
 ## What was NOT verified
 - No outside party has replayed it yet, and the benchmark maintainers have not confirmed it.
 - No human has read the roughly 5,700 lines of `Submission/`. Trust the checkers, not the prose.
-- The comparator ran on our machine only.
+- The full Comparator ran on our machine only. A GitHub Actions run on a clean public runner (`replay.yml`) builds `Solution` and prints axioms (passed 6 Dec 2026).
 
 ## Replay
 ```
