@@ -23,7 +23,7 @@ All nine leaderboard CSVs at that commit (`leaderboard_data/*.csv`) list this ta
 ## What was NOT verified
 - No outside party has replayed it yet, and the benchmark maintainers have not confirmed it.
 - No human has read the roughly 5,700 lines of `Submission/`. Trust the checkers, not the prose.
-- The full Comparator ran on our machine only. A GitHub Actions run on a clean public runner (`replay.yml`) builds `Solution` and prints axioms (passed 6 Dec 2026).
+- The full `lake test` (Comparator + nanoda + Lean kernel, verifier tools at the benchmark's pinned revisions) also passed on a clean public GitHub runner on 6 Dec 2026: https://github.com/viftode4/autoformbench-szemeredi-trotter-lean/actions/runs/47656066797 (`comparator.yml`, manual dispatch; rerun it yourself with one click).
 
 ## Replay
 ```
