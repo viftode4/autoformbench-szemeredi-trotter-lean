@@ -9,7 +9,7 @@ A Lean 4 solution for the AutoformBench task
 - `theorem_8_2_3_crossing_number_inequality` (crossing number of arbitrary continuous arcs, constant 1/64)
 - `theorem_8_2_5_szemeredi_trotter`
 
-The task's leaderboard row for GPT-6 Astra lists it as unsolved (`model_gave_up`).
+All nine leaderboard CSVs at that commit (`leaderboard_data/*.csv`) list this task as failed: `passed=false`, `end_reason=model_gave_up`, with run costs from $8.14 to $113.30.
 
 ## What was verified
 - The benchmark's own workspace test (`lake test`: build, Comparator, nanoda replay, Lean default kernel) was run on `Solution.lean` in this directory, Lean v4.32.2 with the benchmark's Mathlib pin.
